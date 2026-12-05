@@ -218,8 +218,8 @@
     var n = form.name.value.trim(), m = form.email.value.trim(), msg = form.message.value.trim();
     if (!n || !/^\S+@\S+\.\S+$/.test(m) || !msg) { note.textContent = 'Please add your name, a valid email and a message.'; return; }
     var body = msg + '\n\nFrom: ' + n + ' <' + m + '>';
-    window.location.href = 'mailto:diluxlane@gmail.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + n) + '&body=' + encodeURIComponent(body);
-    note.textContent = 'Opening your email app. If nothing opens, write to diluxlane@gmail.com.';
+    window.location.href = 'mailto:dilux@zyberlane.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + n) + '&body=' + encodeURIComponent(body);
+    note.textContent = 'Opening your email app. If nothing opens, write to dilux@zyberlane.com.';
   });
 
   // smooth in-page anchors for fixed header
@@ -234,3 +234,4 @@
   });
   window.addEventListener('load', function () { ScrollTrigger.refresh(); });
 })();
+
