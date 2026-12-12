@@ -17,6 +17,6 @@ This is an independent concept project, not a commercial product.
 HTML, CSS, vanilla JS, GSAP, ScrollTrigger. Deployed on Vercel.
 
 ## Credits
-Inspired by Jishnu Mondal. Adapted by Zyberlane. See credits.html for fonts and assets.
+Inspired by Jishnu Mondal. Adapted by Zyberlane. Font and asset credits are in the credits card in the site footer.
 
 Presented by Zyberlane.
