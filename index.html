@@ -209,13 +209,23 @@
   <div class="foot-bottom">
     <p>Inspired by Jishnu Mondal. Adapted by Zyberlane. This is a portfolio project; the websites shown are independent design studies.</p>
     <a class="presented" href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane &#8599;</a>
-    <a href="credits.html" aria-label="Credits, terms and copyright" style="width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid currentColor;display:inline-flex;align-items:center;justify-content:center;padding:0;font:italic 600 0.8rem/1 Georgia,serif;flex:0 0 auto;text-decoration:none">i</a>
+    <button type="button" aria-haspopup="dialog" aria-controls="credits-card" aria-label="Credits, terms and copyright" style="width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid currentColor;display:inline-flex;align-items:center;justify-content:center;padding:0;font:italic 600 0.8rem/1 Georgia,serif;flex:0 0 auto;text-decoration:none;cursor:pointer;background:none;color:inherit">i</button>
   </div>
+<dialog id="credits-card" aria-labelledby="credits-card-title" style="max-width:460px;width:calc(100vw - 40px);border:none;border-radius:20px;padding:28px;background:#fff;color:#141414">
+  <h3 id="credits-card-title" style="margin:0 0 12px;font-size:22px">Credits, terms and copyright</h3>
+  <p style="margin:0 0 10px;line-height:1.5">Presented by Zyberlane. Inspired by Jishnu Mondal.</p>
+  <p style="margin:0 0 10px;line-height:1.5">A portfolio design study. Not affiliated with, endorsed by or connected to the original site or its owners.</p>
+  <p style="margin:0 0 10px;line-height:1.5">Terms: nothing is sold here; all content is shown for portfolio purposes only.</p>
+  <p style="margin:0 0 10px;line-height:1.5">Privacy: this site has no accounts or forms, no analytics and no tracking cookies; nothing about your visit is stored or sent anywhere.</p>
+  <p style="margin:0 0 20px;line-height:1.5">&copy; 2026 Zyberlane. Rights in third-party names, images and marks remain with their owners.</p>
+  <form method="dialog"><button style="font:inherit;cursor:pointer;padding:10px 22px;border-radius:999px;border:none;background:#141414;color:#fff">Close</button></form>
+</dialog>
 </footer>
 
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="main.js"></script>
+<script>document.querySelector("[aria-controls=credits-card]").addEventListener("click",function(){document.getElementById("credits-card").showModal()});</script>
 </body>
 </html>
 
